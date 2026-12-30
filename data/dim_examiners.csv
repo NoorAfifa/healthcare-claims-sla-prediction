@@ -1,0 +1,19 @@
+examiner_id,examiner_code,team,shift,tenure_months,daily_closure_target
+EXM-01,Examiner-01,Appeals Team A,Morning,7,15
+EXM-02,Examiner-02,Grievances Team B,Mid,13,15
+EXM-03,Examiner-03,Complex Escalations C,Late,6,15
+EXM-04,Examiner-04,Appeals Team A,Morning,34,22
+EXM-05,Examiner-05,Grievances Team B,Mid,50,22
+EXM-06,Examiner-06,Complex Escalations C,Late,43,22
+EXM-07,Examiner-07,Appeals Team A,Morning,7,15
+EXM-08,Examiner-08,Grievances Team B,Mid,30,22
+EXM-09,Examiner-09,Complex Escalations C,Late,43,22
+EXM-10,Examiner-10,Appeals Team A,Morning,48,22
+EXM-11,Examiner-11,Grievances Team B,Mid,32,22
+EXM-12,Examiner-12,Complex Escalations C,Late,41,22
+EXM-13,Examiner-13,Appeals Team A,Morning,31,22
+EXM-14,Examiner-14,Grievances Team B,Mid,6,15
+EXM-15,Examiner-15,Complex Escalations C,Late,42,22
+EXM-16,Examiner-16,Appeals Team A,Morning,45,22
+EXM-17,Examiner-17,Grievances Team B,Mid,13,15
+EXM-18,Examiner-18,Complex Escalations C,Late,17,19
